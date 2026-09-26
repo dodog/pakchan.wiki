@@ -5,7 +5,6 @@ Pakchan resolves changelogs using a layered, source-aware process rather than re
 ### Add a package mapping
 
 - Use the [web form](https://dodog.github.io/pakchan/web/) to submit a package and changelog source.
-- Or open a GitHub issue: [Create an issue](https://github.com/dodog/pakchan/issues/new?labels=submission&template=add-package.yml).
 
 ### General strategy
 
